@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #e5e5e5;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.contenedor{
+    width: 900px;
+    display: grid;
+
+    /* COLUMNAS */
+    grid-template-columns: repeat(4, 1fr);
+
+    /* FILAS */
+    grid-auto-rows: 120px;
+
+    gap: 5px;
+}
+
+.foto{
+    background-size: cover;
+    background-position: center;
+}
+
+/* IMAGENES GRANDES */
+.foto-1{
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+    background-image: url("../imagenes/1.jpg");
+}
+
+.foto-2{
+    background-image: url("../imagenes/2.jpg");
+}
+
+.foto-3{
+    background-image: url("../imagenes/3.jpg");
+}
+
+.foto-4{
+    background-image: url("../imagenes/4.jpg");
+}
+
+.foto-5{
+    background-image: url("../imagenes/5.jpg");
+}
+
+.foto-6{
+    background-image: url("../imagenes/6.jpg");
+}
+
+.foto-7{
+    background-image: url("../imagenes/7.jpg");
+}
+
+.foto-8{
+    grid-column: 3 / 5;
+    grid-row: 3 / 5;
+    background-image: url("../imagenes/8.jpg");
+}
+
+.foto-9{
+    background-image: url("../imagenes/9.jpg");
+}
+
+.foto-10{
+    background-image: url("../imagenes/10.jpg");
+}
+
+.foto-11{
+    background-image: url("../imagenes/11.jpg");
+}
+
+.foto-12{
+    background-image: url("../imagenes/12.jpg");
+}
+
+.foto-13{
+    grid-column: 1 / 3;
+    grid-row: 5 / 7;
+    background-image: url("../imagenes/13.jpg");
+}
+
+.foto-14{
+    background-image: url("../imagenes/14.jpg");
+}
+
+.foto-15{
+    background-image: url("../imagenes/15.jpg");
+}
+
+.foto-16{
+    background-image: url("../imagenes/16.jpg");
+}
+
+.foto-17{
+    background-image: url("../imagenes/17.jpg");
+}
+
+.foto-18{
+    background-image: url("../imagenes/18.jpg");
+}
+
+.foto-19{
+    grid-column: 1 / 3;
+    grid-row: 7 / 9;
+    background-image: url("../imagenes/19.jpg");
+}
+
+.foto-20{
+    background-image: url("../imagenes/20.jpg");
+}
+
+.foto-21{
+    background-image: url("../imagenes/21.jpg");
+}
+
+.foto-22{
+    background-image: url("../imagenes/22.jpg");
+}
+
+.foto-23{
+    background-image: url("../imagenes/23.jpg");
+}
